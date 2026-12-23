@@ -4,6 +4,8 @@ MercuryOM · Computational geometry · Research archive
 
 Can every finite set of points in the plane be joined by straight, noncrossing edges with at most three edges incident to each site and a universal bound on detour? No additional sites are allowed. **This general question remains open here.**
 
+**Reading guide.** Start with the 108-site certificate below for a reproducible finite result. The later Chinese-language reports study a restricted family of grids and are preliminary.
+
 ## An exact finite result
 
 For one 108-site subset of the triangular lattice, the smallest possible worst-pair stretch is **exactly 3**. Even allowing crossings cannot improve the optimum on this instance. The upper bound uses a particular plane graph. The lower bound excludes every graph of degree at most three with stretch strictly below 3 on these sites.
