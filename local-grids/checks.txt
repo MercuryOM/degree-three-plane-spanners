@@ -1,0 +1,17 @@
+--- margins.py
+mesh gaps, density, volume and local lemma budget, 05-06 selected margins PASS
+--- mesh.py
+complete tiling checks {'two_axes': 1182, 'tiles': 98168, 'T_junctions': 48200, 'interfaces': 49996}
+PASS
+--- stress.py
+{'aligned_old_walls': 1339, 'cells_with_copy': 2345, 'contact': 1068, 'copy_contact': 329, 'corner_after_copy': 341, 'corner_reject': 85, 'corner_relay': 420, 'double_copy': 85, 'edges': 6774, 'entries': 15461, 'extra': 311, 'graphs': 129, 'max_ratio_bound': 33, 'mixed': 138, 'new_unmatched': 1184, 'ordered': 451716, 'ordinary': 5395, 'rich_not_near': 830, 'side_pairs': 950, 'singleton_contact': 46, 'skipped': 548, 'strip': 66, 'strip_free': 98}
+PASS
+--- nine.py
+sample shift 0 denominator 16 [((-29492, 67108864), (36044, 67105588), 0, 0, 9, 'contact'), ((-32768, -67108864), (32768, -67105588), 0, 0, 7, 'contact'), ((-32768, -67108864), (-29492, 67108864), 1, 0, 6, 'contact'), ((32768, -67105588), (36044, 67105588), 1, 0, 6, 'contact'), ((-549755846656, 0), (-32768, -67108864), 0, 2, 2, 'ordinary'), ((-19661, -201326592), (-32768, -67108864), 1, 6, 6, 'ordinary'), ((-16384, -335544320), (-19661, -201326592), 1, 6, 6, 'ordinary'), ((-18023, 201326592), (-14746, 335544320), 1, 6, 6, 'ordinary'), ((-29492, 67108864), (-18023, 201326592), 1, 6, 6, 'ordinary')]
+sample shift 0 denominator 1000000000000 [((-14746, 335544320), (32768, -67105588), 0, 0, 0, 'ordinary'), ((-32768, -67108864), (-29492, 67108864), 1, 0, 6, 'contact'), ((32768, -67105588), (36044, 67105588), 1, 0, 0, 'ordinary'), ((-549755846656, 0), (-32768, -67108864), 0, 2, 2, 'ordinary'), ((-19661, -201326592), (-32768, -67108864), 1, 6, 6, 'ordinary'), ((-16384, -335544320), (-19661, -201326592), 1, 6, 6, 'ordinary'), ((-18023, 201326592), (-14746, 335544320), 1, 6, 6, 'ordinary'), ((-29492, 67108864), (-18023, 201326592), 1, 6, 6, 'ordinary')]
+{'actual_degree4': 96, 'actual_subcubic': 194, 'early_rich_contact': 120, 'forced_long_first_step': 194, 'forced_v2': 270, 'forced_v3': 20, 'high': 145, 'low': 145, 'target_degree4': 96, 'total': 290}
+PASS
+--- comparison.py
+comparison graphs {'double': 114, 'ordered': 114240, 'max_bound': 2, 'graphs': 16}
+PASS
+R7 finite tests passed

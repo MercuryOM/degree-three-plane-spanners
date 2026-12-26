@@ -4,7 +4,23 @@ MercuryOM · Computational geometry · Research archive
 
 Can every finite set of points in the plane be joined by straight, noncrossing edges with at most three edges incident to each site and a universal bound on detour? No additional sites are allowed. **This general question remains open here.**
 
-**Reading guide.** Start with the 108-site certificate below for a reproducible finite result. The later Chinese-language reports study a restricted family of grids and are preliminary.
+## General upper bound · local rectangular grids
+
+For every set of $n\ge 2$ distinct planar sites, the construction gives one connected straight-line plane graph of maximum degree three on exactly the input sites with all-pairs stretch at most
+
+$$
+n^{1/3}\exp\!\big(O(\sqrt{\log(2n)})\big).
+$$
+
+Collinearities, ties and arbitrary distance spread are allowed. The subpolynomial factor remains. The obstruction in the manuscript concerns a restricted set of construction rules. It does not rule out constant stretch on general inputs.
+
+Each parent cell can choose its own cuts. At shared sides we propagate subdivision points only once. Near a corner, cells with several sites allow a detour through a third cell using two bridges. A simultaneous avoidance argument controls the remaining close pairs.
+
+* [Current manuscript and proof order, Chinese](local-grids/README.md) · [Construction](local-grids/01-构图与一般界.md) · [Limits of the method](local-grids/05-九点局面.md)
+* Run **python -B local-grids/replay.py** with standard Python 3.10+ and assertions enabled. Compare with [the reference log](local-grids/checks.txt). Finite tests do not establish the asymptotic estimate.
+* [Earlier English manuscript](general-bound/README.md) gives the weaker square-root exponent with a subpolynomial factor using a different construction.
+
+Both general bounds have received internal mathematical checks. Neither has been formally verified or externally peer reviewed. AI tools contributed extensively to the research, verification and writing.
 
 ## An exact finite result
 

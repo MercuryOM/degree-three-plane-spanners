@@ -1,0 +1,15 @@
+---- verify.py
+row states 597870 max overlap 3 example ((1, 1, 1), (1, 1, 1), [(0, 3)])
+excluded {'strip': 97}
+checked {'added': 540, 'cocircular': 20, 'collinear': 20, 'cycles_rank': 324, 'delayed': 16, 'distinct_targets': 4, 'edges': 6722, 'graphs': 163, 'lattice': 3, 'max_delay': 6, 'max_integer_stretch_bound': 83, 'max_root_visits': 32, 'merged': 4, 'mixed_sources': 3, 'multi_band_sources': 226, 'multi_delayed': 4, 'ordered_pairs': 320376, 'ordinary': 6166, 'quotient_sources': 2823, 'random': 116, 'sites': 6561, 'targeted': 4, 'x_delayed': 12, 'y_delayed': 4}
+bypassing strip exclusion [((-1300000, 200000), (-10, 300000), 0, 0, 0, 'ordinary'), ((-10, 300000), (10, 300020), 0, 0, 3, 'delayed'), ((-5, 100000), (-10, 300000), 1, 1, 1, 'ordinary'), ((-10, 300000), (-7, 600000), 1, 1, 1, 'ordinary')]
+PASS
+---- stress.py
+deep case: floor(log2(spread)) 1254
+ablation, vertices ((-841287659587597198, -442282986618262024), (-841287219782946094, -442282964628029470), (-841287549636434422, -586398174694117896), (-841287494660853034, -298167798542406152), (-2282439320443830366, -488399846802535902), (-7975707144972304448, 4609008717038984988)) edges [((-7975707144972304448, 4609008717038984988), (-2282439320443830366, -488399846802535902)), ((-2282439320443830366, -488399846802535902), (-841287659587597198, -442282986618262024)), ((-841287659587597198, -442282986618262024), (-841287219782946094, -442282964628029470)), ((-841287659587597198, -442282986618262024), (-841287494660853034, -298167798542406152)), ((-841287549636434422, -586398174694117896), (-841287659587597198, -442282986618262024))]
+{'accepted': 95, 'accepted_circle': 16, 'accepted_deep': 1, 'accepted_lattice': 16, 'accepted_line': 16, 'accepted_max_J': 315, 'accepted_mixed': 46, 'actual_degree4': 1, 'added_alongside_delays': 368, 'checked_entries': 3769, 'corner_rejected': 1, 'delay_2': 129, 'delay_3': 64, 'delay_4': 64, 'delayed': 257, 'excluded_strip': 19, 'horizontal': 64, 'max_J': 315, 'ordinary': 6273, 'overlap_0': 13558, 'overlap_1': 1318, 'overlap_2': 885, 'overlap_3': 83, 'reused': 71, 'route_calls': 591306, 'routes': 168187, 'subproblem_starts': 25446, 'supplement': 504, 'vertical': 193}
+PASS
+---- windows.py
+coefficients of T (inflated) 5760000 1440000000 83955916800000 total 83957362560000
+grid, angular, cutoff and diameter numerical margins PASS
+prefix tests 97650 with at least one rise above previous minimum 96864
