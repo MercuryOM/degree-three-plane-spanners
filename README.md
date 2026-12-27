@@ -1,3 +1,15 @@
+# Degree-three plane spanners for restricted point sets
+
+**MercuryOM · Research candidate · Not peer reviewed**
+
+Proposed constant stretch for bounded convex layers and a local tree-length condition. Neither establishes a universal constant for arbitrary point sets. Run python -B replay.py for finite checks only.
+
+[Proof notes and supporting materials](layers/) in Chinese. References to earlier internal experiments may point outside this snapshot. No priority claim. AI systems contributed substantially to discovery, proofs, code, drafting and checks. Original work © MercuryOM. All rights reserved.
+
+---
+
+## Earlier work
+
 # Plane spanners of maximum degree three
 
 MercuryOM · Computational geometry · Research archive

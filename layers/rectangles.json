@@ -1,0 +1,20 @@
+{
+  "T": 2961,
+  "aligned": 33397,
+  "cells": 66067,
+  "copy": 2400,
+  "delayed": 1385,
+  "double_copy": 94,
+  "edges": 6555,
+  "eligible": 1569,
+  "full": 12,
+  "graphs": 47,
+  "max_stretch_milli": 204584,
+  "multi": 195,
+  "ordinary": 5170,
+  "pairs": 492567,
+  "points": 6234,
+  "tied_projections": 6701,
+  "ties_used": 1848,
+  "unique_block_pairs": 132276
+}
