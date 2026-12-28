@@ -1,5 +1,20 @@
 # Degree-three plane spanners for restricted point sets
 
+**MercuryOM · v0.3-preprint · Research preprint material, not peer reviewed**
+
+For finite planar point sets we give plane straight-line spanners of maximum degree three with stretch O(min{n^(1/3), Δ^(2/5)}), where Δ denotes spread. A constant bound independent of n and Δ remains open.
+
+- C · [English paper](preprints/v0.3-preprint/plane-spanners.pdf) · [Source and reproducibility files](preprints/v0.3-preprint/plane-spanners-source.zip)
+- [SHA-256 checksums](preprints/v0.3-preprint/SHA256SUMS.txt)
+
+AI systems contributed to mathematical exploration, implementation, drafting and internal checks. All rights reserved for original work.
+
+---
+
+## Earlier materials and version history
+
+### Degree-three plane spanners for restricted point sets
+
 **MercuryOM · Research candidate · Not peer reviewed**
 
 Proposed constant stretch for bounded convex layers and a local tree-length condition. Neither establishes a universal constant for arbitrary point sets. Run python -B replay.py for finite checks only.

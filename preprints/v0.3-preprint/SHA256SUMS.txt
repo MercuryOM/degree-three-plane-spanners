@@ -1,0 +1,2 @@
+d7f611ed991c8c0f94bf58f121bef864b8af0ff386bb846953e8f8be8a3117a2  plane-spanners-source.zip
+214b6b082fca9e52423a07a8ec10b606e41865e52cbd6876c9304d522cdfb774  plane-spanners.pdf
